@@ -1,0 +1,29 @@
+
+Thank you for your interest in contributing to this JavaScript practice repository! Contributions make this resource more useful for everyone.
+
+How to contribute
+
+1. Fork the repository and create a feature branch: `feature/<topic>-<short-description>`.
+2. Add or update files under the appropriate folder in `Questions/` or `Answers/`.
+3. Keep each task self-contained: include a short problem statement, input/output examples, constraints, and expected difficulty.
+4. When adding solutions, include an explanation and (optionally) small unit tests or usage examples.
+5. Commit changes with clear messages: `Add: <topic> - <one-line summary>` or `Fix: <file> - <short explanation>`.
+6. Open a Pull Request describing what you changed and why. Link to related issues when applicable.
+
+Guidelines
+
+- File naming: use descriptive names, prefer `kebab-case` or `camelCase` for filenames, and ensure `.md` for markdown resources.
+- Content style: write clear, concise problem statements and use code blocks for examples.
+- Code style: prefer modern JavaScript (ES6+) and write readable, well-commented code when providing solutions.
+- Tests: small, focused tests are encouraged. You may provide example usage in the markdown or a simple test file.
+
+Review process
+
+- PRs will be reviewed for clarity, correctness, and formatting.
+- Maintainers may request changes before merging.
+
+Reporting issues
+
+- Open issues for bugs, typos, unclear problems, or suggestions for new topics.
+
+Thank you — your contributions help learners worldwide!
